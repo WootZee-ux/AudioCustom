@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema principala a aplicatiei Audio Custom -->
+    <!-- Fara ActionBar, folosim BottomNavigation -->
+    <style name="Theme.AudioCustom" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Culori principale -->
+        <item name="colorPrimary">@color/pink_primary</item>
+        <item name="colorSecondary">@color/pink_soft</item>
+
+        <!-- Fundal si text -->
+        <item name="android:colorBackground">@color/cream_background</item>
+        <item name="android:textColor">@color/black_elegant</item>
+
+        <!-- Bara de status -->
+        <item name="android:statusBarColor">@color/pink_primary</item>
+
+    </style>
+
+</resources>

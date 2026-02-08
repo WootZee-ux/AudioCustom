@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Culori principale prezentare audio -->
+    <color name="pink_primary">#4A6FA5</color>
+    <color name="pink_soft">#F6AE2D</color>
+
+    <color name="black_elegant">#1E2A38</color>
+    <color name="white_clean">#FFFFFF</color>
+    <color name="cream_background">#F4F1EA</color>
+    <color name="blue_primary">#2F4A6D</color>
+    <color name="blue_light">#6FA7E3</color>
+    <color name="surface_soft">#F8FAFC</color>
+    <color name="outline_soft">#D6DEE9</color>
+
+</resources>

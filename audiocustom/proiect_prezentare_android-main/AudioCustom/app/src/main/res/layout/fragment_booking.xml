@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Programare servicii audio"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/black_elegant" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Completeaza datele si trimite cererea pentru serviciul audio dorit."
+            android:layout_marginTop="6dp"
+            android:textColor="@color/black_elegant" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="16dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="18dp"
+            android:elevation="1dp">
+
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nume si prenume"
+                android:inputType="textPersonName"
+                android:background="@drawable/bg_input"
+                android:padding="12dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="12dp" />
+
+            <EditText
+                android:id="@+id/etPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Telefon"
+                android:inputType="phone"
+                android:background="@drawable/bg_input"
+                android:padding="12dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="12dp" />
+
+            <EditText
+                android:id="@+id/etDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Data preferata (ex: 15.02.2026)"
+                android:inputType="text"
+                android:background="@drawable/bg_input"
+                android:padding="12dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Selecteaza serviciul"
+                android:textStyle="bold"
+                android:textColor="@color/black_elegant" />
+
+            <Spinner
+                android:id="@+id/spServiceType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_input"
+                android:padding="8dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="12dp" />
+
+            <EditText
+                android:id="@+id/etService"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Detalii suplimentare (optional)"
+                android:inputType="text"
+                android:background="@drawable/bg_input"
+                android:padding="12dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="12dp" />
+
+            <CheckBox
+                android:id="@+id/cbPremium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pachet premium (+150 lei)"
+                android:textColor="@color/black_elegant" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="12dp" />
+
+            <Button
+                android:id="@+id/btnEstimate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Calculeaza estimarea"
+                android:background="@drawable/bg_button_primary"
+                android:textColor="@color/white_clean" />
+
+            <TextView
+                android:id="@+id/tvEstimate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="@color/black_elegant"
+                android:layout_marginTop="10dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="18dp" />
+
+            <Button
+                android:id="@+id/btnSubmit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Trimite cererea"
+                android:background="@drawable/bg_button_primary"
+                android:textColor="@color/white_clean" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
+$

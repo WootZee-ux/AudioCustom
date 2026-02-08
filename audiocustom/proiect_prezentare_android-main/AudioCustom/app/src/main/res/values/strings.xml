@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AudioCustom</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string-array name="service_options">
+        <item>Instalare sistem audio auto</item>
+        <item>Insonorizare habitaclu</item>
+        <item>Upgrade difuzoare &amp; amplificator</item>
+        <item>Tuning DSP &amp; calibrare</item>
+        <item>Consultanta configurare</item>
+    </string-array>
+</resources>

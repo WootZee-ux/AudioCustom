@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_hero"
+            android:padding="20dp"
+            android:elevation="2dp">
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/ic_nav_presentation"
+                android:tint="@color/white_clean" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Audio Custom Studio"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="@color/white_clean"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Configurari audio auto, upgrade-uri si tuning profesional pentru sunet impecabil."
+                android:textSize="15sp"
+                android:textColor="@color/white_clean"
+                android:layout_marginTop="6dp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="20dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="18dp"
+            android:elevation="1dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aceasta este o aplicatie mobila care prezinta servicii audio auto complete. Aplicatia permite vizualizarea serviciilor, a pachetelor si trimiterea unei cereri rapide de programare."
+                android:textSize="16sp"
+                android:textColor="@color/black_elegant"
+                android:lineSpacingExtra="6dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="18dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Prezentare realizata de:"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/black_elegant" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Uta Daniel\nConsultant audio"
+                android:textSize="14sp"
+                android:textColor="@color/black_elegant"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Spatiu -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="24dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="18dp"
+            android:elevation="1dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Idei rapide pentru prezentare"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/black_elegant" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Pachete combo: difuzoare + amplificator + DSP\n• Insonorizare completa pentru reducerea vibratiilor\n• Programari rapide direct din aplicatie\n• Garantie extinsa pentru montaj si componente\n• Calibrare audio personalizata pe stilul tau"
+                android:textSize="14sp"
+                android:textColor="@color/black_elegant"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="20dp" />
+
+        <!-- Buton contact -->
+        <Button
+            android:id="@+id/btnContact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contact rapid"
+            android:background="@drawable/bg_button_primary"
+            android:textColor="@color/white_clean" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="12dp" />
+
+        <Button
+            android:id="@+id/btnExitApp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Inchide aplicatia"
+            android:background="@drawable/bg_button_primary"
+            android:textColor="@color/white_clean" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@+id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="ro.uta.daniel.audiocustom.HomeFragment"
+        android:label="Prezentare" />
+
+    <fragment
+        android:id="@+id/servicesFragment"
+        android:name="ro.uta.daniel.audiocustom.ServicesFragment"
+        android:label="Pachete" />
+
+    <fragment
+        android:id="@+id/bookingFragment"
+        android:name="ro.uta.daniel.audiocustom.BookingFragment"
+        android:label="Consultanta" />
+</navigation>
